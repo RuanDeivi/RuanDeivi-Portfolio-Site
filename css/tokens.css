@@ -1,0 +1,86 @@
+/* ==========================================================================
+   DESIGN TOKENS — Ruan Deivisson · Cyber Security & Infra Portfolio
+   Aesthetic: Obsidian Dark + Volumetric Scroll Lighting (SaaS Showcase)
+   ========================================================================== */
+
+:root {
+  /* Core Void & Glass Surfaces */
+  --bg-void: #04070d;
+  --bg-deep: #070b14;
+  --bg-surface: #0b111e;
+  --bg-surface-2: #10192b;
+  --bg-glass: rgba(11, 17, 30, 0.72);
+  --bg-glass-strong: rgba(8, 13, 24, 0.88);
+
+  /* Text Hierarchy (WCAG AA/AAA verified on #04070d / #0b111e) */
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  /* Dynamic Lighting Accents (shiftable by role/section) */
+  --beam-rgb: 20, 226, 210;       /* Electric Cyber Teal */
+  --beam-2-rgb: 59, 130, 246;     /* Electric Cobalt Blue */
+  --beam-3-rgb: 16, 185, 129;     /* Verified Emerald */
+  --accent: #14e2d2;
+  --accent-strong: #2dd4bf;
+  --accent-cobalt: #3b82f6;
+  --accent-emerald: #10b981;
+  --accent-amber: #f59e0b;
+  --accent-danger: #f43f5e;
+
+  /* Borders & Specular Highlights */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-hover: rgba(var(--beam-rgb), 0.36);
+  --specular-top: rgba(255, 255, 255, 0.14);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Radius & Elevation */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  --shadow-card: 0 24px 60px -24px rgba(0, 0, 0, 0.75),
+                 inset 0 1px 0 var(--specular-top);
+  --shadow-stage: 0 40px 100px -20px rgba(0, 0, 0, 0.88),
+                  0 0 80px -24px rgba(var(--beam-rgb), 0.22),
+                  inset 0 1px 0 rgba(255, 255, 255, 0.18);
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Scroll-Driven Lighting Live Vars (updated by js/lighting.js) */
+  --scroll-progress: 0;
+  --hero-progress: 0;
+  --beam-spread: 1;
+  --beam-opacity: 0.85;
+  --stage-tilt: 14deg;
+  --stage-scale: 0.94;
+  --stage-glow: 0.35;
+
+  /* Layout */
+  --container-max: 1180px;
+  --header-h: 72px;
+}
+
+/* Role Switcher Dynamic Lighting Shifts */
+[data-active-role="soc"] {
+  --beam-rgb: 20, 226, 210;
+  --beam-2-rgb: 59, 130, 246;
+}
+
+[data-active-role="infra"] {
+  --beam-rgb: 56, 189, 248;
+  --beam-2-rgb: 99, 102, 241;
+}
+
+[data-active-role="estagio"] {
+  --beam-rgb: 16, 185, 129;
+  --beam-2-rgb: 20, 226, 210;
+}

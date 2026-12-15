@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="pt-BR" data-active-role="soc">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ruan Deivisson | Cyber Segurança · Analista SOC Jr · Infraestrutura Jr · Estágio T.I.</title>
+  <meta name="description" content="Portfólio interativo de Ruan Deivisson — foco em Analista SOC Jr, Infraestrutura Jr e Estágio em T.I. Formação Cisco em Hacker Ético, vivência em Redes, CFTV e Suporte N1/N2, e criador do WinAudit em Python." />
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Ruan Deivisson | Cyber Segurança · Analista SOC Jr · Infraestrutura Jr" />
+  <meta property="og:description" content="Portfólio com showcase interativo do WinAudit (Windows Security Auditor em Python), Help Desk API, 12 certificações e prática real em Redes, CFTV e Suporte N1/N2." />
+  <meta property="og:image" content="assets/images/winaudit.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/lighting.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Scroll Filament Progress -->
+  <div class="scroll-progress-bar" aria-hidden="true">
+    <div class="scroll-progress-fill"></div>
+  </div>
+
+  <!-- Ambient Atmospheric Layers -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-grid" aria-hidden="true"></div>
+
+  <!-- Glass Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Voltar ao início — Ruan Deivisson">
+        <span class="brand-mark">RD</span>
+        <span>
+          Ruan Deivisson
+          <span class="brand-sub">Cyber · SOC · Infra</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#vagas">Por que eu?</a>
+        <a href="#projetos">WinAudit &amp; Projetos</a>
+        <a href="#competencias">Competências</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#certificacoes">Cursos (12)</a>
+        <a href="#triagem">Playbook SOC</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-glass btn-sm" href="cv.html">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"/></svg>
+          CV PDF
+        </a>
+        <a class="btn btn-primary btn-sm" href="#contato">Falar Comigo</a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Menu mobile">
+    <a href="#vagas">Por que me contratar?</a>
+    <a href="#projetos">WinAudit &amp; Projetos</a>
+    <a href="#competencias">Competências Técnicas</a>
+    <a href="#experiencia">Experiência &amp; Formação</a>
+    <a href="#certificacoes">12 Cursos e Certificações</a>
+    <a href="#triagem">Playbook SOC N1</a>
+    <a href="#contato">Contato Direto</a>
+    <a href="cv.html">Visualizar / Baixar Currículo PDF</a>
+  </nav>
+
+  <main>
+    <!-- ====================================================================
+         HERO + VOLUMETRIC LAMP BEAM + 3D SCROLL-ANIMATED SHOWCASE STAGE
+         ==================================================================== -->
+    <section class="hero" id="inicio">
+      <!-- Volumetric Top Conic Lighting Beam -->
+      <div class="hero-lamp" aria-hidden="true">
+        <div class="hero-lamp__filament"></div>
+        <div class="hero-lamp__cone-left"></div>
+        <div class="hero-lamp__cone-right"></div>
+        <div class="hero-lamp__halo"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero-header">
+          <span class="pill-kicker">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Disponível · Analista SOC Jr · Infraestrutura Jr · Estágio em T.I.
+          </span>
+
+          <h1 class="hero-title">
+            Segurança Defensiva, Infraestrutura Real &amp; Código em Python.
+          </h1>
+
+          <p class="hero-lead">
+            Sou <strong>Ruan Deivisson</strong> — transformo formação em <strong>Hacker Ético (Cisco)</strong>,
+            prática real em <strong>Redes, CFTV e Suporte N1/N2</strong> e projetos próprios como o
+            <strong>WinAudit</strong> em entrega concreta desde o primeiro dia no seu time de T.I.
+          </p>
+
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="#projetos">
+              Explorar WinAudit
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn-glass" href="https://github.com/RuanDeivi/WinAudit" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61a3.18 3.18 0 0 0-1.33-1.76c-1.09-.74.08-.73.08-.73a2.52 2.52 0 0 1 1.84 1.24 2.56 2.56 0 0 0 3.5 1 2.56 2.56 0 0 1 .76-1.61c-2.67-.3-5.47-1.33-5.47-5.93a4.64 4.64 0 0 1 1.24-3.22 4.31 4.31 0 0 1 .12-3.18s1.01-.32 3.3 1.23a11.38 11.38 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23a4.31 4.31 0 0 1 .12 3.18 4.64 4.64 0 0 1 1.24 3.22c0 4.61-2.81 5.63-5.48 5.92a2.86 2.86 0 0 1 .82 2.22v3.29c0 .32.21.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
+              GitHub WinAudit
+            </a>
+            <a class="btn btn-glass" href="cv.html">Baixar Currículo PDF</a>
+          </div>
+
+          <div class="hero-proof">
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              5 Certificações Cisco Networking Academy
+            </span>
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              ADS · Cruzeiro do Sul (2026–2028)
+            </span>
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              São Bernardo do Campo - SP · Presencial/Híbrido/Remoto
+            </span>
+          </div>
+        </div>
+
+        <!-- 3D Scroll-Animated Illuminated Showcase Stage -->
+        <div class="showcase-stage-wrap" id="showcase-stage-wrap">
+          <div class="showcase-backlight" aria-hidden="true"></div>
+
+          <div class="showcase-stage">
+            <div class="window-chrome">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+
+              <div class="window-tabs" role="tablist" aria-label="Prévia interativa dos projetos">
+                <button class="window-tab is-active" type="button" role="tab" aria-selected="true" data-stage-tab="winaudit">
+                  WinAudit · Relatório
+                </button>
+                <button class="window-tab" type="button" role="tab" aria-selected="false" data-stage-tab="cli">
+                  WinAudit · CLI Live
+                </button>
+                <button class="window-tab" type="button" role="tab" aria-selected="false" data-stage-tab="api">
+                  Help Desk API
+                </button>
+              </div>
+
+              <div class="window-status">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                SOMENTE LEITURA · ZERO DEPS
+              </div>
+            </div>
+
+            <div class="window-body">
+              <!-- TAB 1: Interactive WinAudit Live Report Preview -->
+              <div class="stage-panel is-active" data-stage-panel="winaudit">
+                <div class="wa-dash-grid">
+                  <div class="wa-score-card">
+                    <div class="wa-gauge" aria-label="Nota de segurança 79 de 100">
+                      <svg viewBox="0 0 140 140">
+                        <defs>
+                          <linearGradient id="waGaugeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#f59e0b" />
+                            <stop offset="100%" stop-color="#fbbf24" />
+                          </linearGradient>
+                        </defs>
+                        <circle class="wa-gauge-track" cx="70" cy="70" r="60" />
+                        <circle class="wa-gauge-fill" cx="70" cy="70" r="60" />
+                      </svg>
+                      <div class="wa-gauge-center">
+                        <span class="wa-gauge-num">79</span>
+                        <span class="wa-gauge-sub">de 100</span>
+                      </div>
+                    </div>
+                    <span class="risk-pill">NÍVEL DE RISCO: MÉDIO</span>
+                    <p class="wa-score-meta">
+                      Resultado real da auditoria do <strong>WinAudit</strong> em Windows 11 (Python 3 + PowerShell JSON).
+                    </p>
+                    <button class="btn btn-glass btn-sm" type="button" data-lightbox-src="assets/images/winaudit.png" data-lightbox-caption="WinAudit — Captura real do relatório HTML gerado em Windows 11">
+                      Ampliar captura real
+                    </button>
+                  </div>
+
+                  <div class="wa-right">
+                    <div class="wa-kpis">
+                      <div class="wa-kpi" style="--kpi-color:#10b981;">
+                        <strong>20</strong>
+                        <span>Aprovadas</span>
+                      </div>
+                      <div class="wa-kpi" style="--kpi-color:#f59e0b;">
+                        <strong>4</strong>
+                        <span>Alertas</span>
+                      </div>
+                      <div class="wa-kpi" style="--kpi-color:#f43f5e;">
+                        <strong>1</strong>
+                        <span>Falha</span>
+                      </div>
+                      <div class="wa-kpi" style="--kpi-color:#38bdf8;">
+                        <strong>7</strong>
+                        <span>Informativos</span>
+                      </div>
+                    </div>
+
+                    <div class="wa-findings" role="list">
+                      <button class="wa-finding is-selected" type="button" data-note="Recomendação WinAudit: definir comprimento mínimo de pelo menos 12 caracteres via gpedit.msc > Política de Contas.">
+                        <span class="sev-tag sev-tag--fail">Falha</span>
+                        <span class="wa-finding-text">
+                          <strong>Comprimento mínimo da senha</strong>
+                          <span>Política abaixo de 12 caracteres detectada no módulo password_policy.py</span>
+                        </span>
+                        <span class="wa-finding-cat">ACESSO</span>
+                      </button>
+
+                      <button class="wa-finding" type="button" data-note="Recomendação WinAudit: se o compartilhamento SMB não for necessário, desative-o ou restrinja entrada na porta 445 via Windows Defender Firewall.">
+                        <span class="sev-tag sev-tag--warn">Alerta</span>
+                        <span class="wa-finding-text">
+                          <strong>Portas 135, 139 e 445 (SMB/RPC) em LISTENING</strong>
+                          <span>Superfície de rede mapeada com PID e processo dono em network.py</span>
+                        </span>
+                        <span class="wa-finding-cat">REDE</span>
+                      </button>
+
+                      <button class="wa-finding" type="button" data-note="Verificação aprovada: Windows Defender ativo, proteção em tempo real ligada, Tamper Protection ativa e perfis de Firewall habilitados.">
+                        <span class="sev-tag sev-tag--pass">Aprovado</span>
+                        <span class="wa-finding-text">
+                          <strong>Windows Defender &amp; 3 Perfis de Firewall</strong>
+                          <span>Antivírus, Tamper Protection e bloqueio padrão de entrada validados</span>
+                        </span>
+                        <span class="wa-finding-cat">DEFESA</span>
+                      </button>
+                    </div>
+
+                    <div class="wa-bar-footer">
+                      <span id="wa-finding-note">Recomendação WinAudit: definir comprimento mínimo de pelo menos 12 caracteres via gpedit.msc &gt; Política de Contas.</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- TAB 2: Interactive WinAudit CLI Simulator -->
+              <div class="stage-panel" data-stage-panel="cli">
+                <div class="cli-shell">
+                  <div class="cli-toolbar">
+                    <span class="cli-cmd">PS C:\WinAudit&gt; python main.py  <span style="color:var(--text-muted);"># [1] Auditoria completa</span></span>
+                    <button class="btn btn-primary btn-sm" type="button" id="run-cli-sim">Simular Auditoria</button>
+                  </div>
+                  <div class="cli-output" id="cli-output" aria-live="polite"></div>
+                </div>
+              </div>
+
+              <!-- TAB 3: Help Desk API Interactive Swagger Preview -->
+              <div class="stage-panel" data-stage-panel="api">
+                <div class="api-grid">
+                  <div class="api-endpoints">
+                    <button class="api-ep is-selected" type="button" data-api-key="list">
+                      <span class="http-badge http-get">GET</span>
+                      <span class="api-path">/chamados</span>
+                      <span class="api-desc">Listar chamados</span>
+                    </button>
+                    <button class="api-ep" type="button" data-api-key="create">
+                      <span class="http-badge http-post">POST</span>
+                      <span class="api-path">/chamados</span>
+                      <span class="api-desc">Criar chamado</span>
+                    </button>
+                    <button class="api-ep" type="button" data-api-key="get">
+                      <span class="http-badge http-get">GET</span>
+                      <span class="api-path">/chamados/{id}</span>
+                      <span class="api-desc">Buscar por ID</span>
+                    </button>
+                    <button class="api-ep" type="button" data-api-key="patch">
+                      <span class="http-badge http-patch">PATCH</span>
+                      <span class="api-path">/chamados/{id}</span>
+                      <span class="api-desc">Atualizar status</span>
+                    </button>
+                  </div>
+
+                  <div class="api-json-box">
+                    <div class="api-json-head">
+                      <span>FastAPI + SQLite + Pydantic</span>
+                      <span id="api-json-status">200 OK · application/json</span>
+                    </div>
+                    <pre id="api-json-code"></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         POR QUE ME CONTRATAR? — ROLE SWITCHER (SOC JR / INFRA JR / ESTÁGIO)
+         ==================================================================== -->
+    <section class="section lit-section" id="vagas">
+      <div class="section-horizon" aria-hidden="true">
+        <span class="horizon-node"></span>
+      </div>
+
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">// PRONTIDÃO PARA O MERCADO</span>
+          <h2 class="section-title">Sem experiência formal no cargo? Veja o que já construí na prática.</h2>
+          <p class="section-desc">
+            Acredito que preparação real se prova com código, estudo disciplinado e prática técnica.
+            Selecione a vaga abaixo para ver exatamente como minhas habilidades fazem diferença no seu time:
+          </p>
+        </div>
+
+        <div class="role-tabs reveal" role="tablist" aria-label="Escolha o perfil de vaga">
+          <button class="role-tab is-active" type="button" role="tab" aria-selected="true" data-role="soc">
+            <span class="role-tab-num">01</span>
+            Analista SOC Jr
+          </button>
+          <button class="role-tab" type="button" role="tab" aria-selected="false" data-role="infra">
+            <span class="role-tab-num">02</span>
+            Infraestrutura Jr
+          </button>
+          <button class="role-tab" type="button" role="tab" aria-selected="false" data-role="estagio">
+            <span class="role-tab-num">03</span>
+            Estágio em T.I.
+          </button>
+        </div>
+
+        <div class="spotlight-card role-banner reveal">
+          <div>
+            <h3 id="role-title">Pronto para somar na linha de frente como Analista SOC Jr</h3>
+            <p id="role-subtitle"></p>
+          </div>
+          <a class="btn btn-primary" id="role-cta" href="#contato" target="_blank" rel="noopener">Falar sobre vaga SOC Jr</a>
+        </div>
+
+        <div class="role-grid reveal" id="role-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         STICKY SCROLL LIGHTING SHOWCASE — WINAUDIT + HELP DESK API + INFRA
+         ==================================================================== -->
+    <section class="section lit-section" id="projetos">
+      <div class="section-horizon" aria-hidden="true">
+        <span class="horizon-node"></span>
+      </div>
+
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">// PROJETO EM DESTAQUE · SCROLL SHOWCASE</span>
+          <h2 class="section-title">WinAudit: Windows Security Auditor em Python</h2>
+          <p class="section-desc">
+            Desenvolvido do zero usando apenas a biblioteca padrão do Python + PowerShell JSON + HTML5/CSS3.
+            Role ou clique nas etapas para iluminar cada camada do projeto.
+          </p>
+        </div>
+
+        <div class="sticky-showcase">
+          <div class="sticky-steps">
+            <article class="spotlight-card story-step is-active" data-story="report">
+              <span class="step-badge">01 · RELATÓRIO EXECUTIVO HTML</span>
+              <h3>Nota de Segurança (0–100) &amp; Recomendações Priorizadas</h3>
+              <p>
+                Audita Windows 10/11 em 8 módulos independentes (Defender, Firewall, Usuários, Administradores via SID,
+                Portas LISTENING, Processos, Atualizações e Política de Senhas) e entrega um relatório HTML claro/escuro
+                pronto para decisão rápida em SOC e Infra.
+              </p>
+              <div class="step-pills">
+                <span class="tag-chip">Score de Risco</span>
+                <span class="tag-chip">HTML5 / CSS3</span>
+                <span class="tag-chip">Dark &amp; Light</span>
+                <span class="tag-chip">8 Módulos</span>
+              </div>
+            </article>
+
+            <article class="spotlight-card story-step" data-story="terminal">
+              <span class="step-badge">02 · CLI MODULAR &amp; ZERO DEPENDÊNCIAS</span>
+              <h3>Execução Rápida sem Instalar Bibliotecas Externas</h3>
+              <p>
+                Roda em qualquer máquina Windows com Python 3.8+ via menu interativo no terminal — permitindo rodar
+                auditoria completa ou um módulo específico, com falhas isoladas para nunca interromper o diagnóstico.
+              </p>
+              <div class="step-pills">
+                <span class="tag-chip">Python 3 Stdlib</span>
+                <span class="tag-chip">PowerShell JSON</span>
+                <span class="tag-chip">Falhas Isoladas</span>
+                <span class="tag-chip">MIT License</span>
+              </div>
+            </article>
+
+            <article class="spotlight-card story-step" data-story="security">
+              <span class="step-badge">03 · SEGURANÇA BY DESIGN NO CÓDIGO</span>
+              <h3>Arquitetura Somente Leitura &amp; Proteção contra Modificação</h3>
+              <p>
+                Em <code>core.py</code>, uma trava regex bloqueia qualquer comando PowerShell com verbos destrutivos
+                (<code>Set-</code>, <code>Remove-</code>, <code>Stop-</code>, <code>Disable-</code>). Sem <code>shell=True</code>,
+                com timeout rígido, identificação de grupos por SID independente de idioma e escape completo via <code>html.escape</code>.
+              </p>
+              <div class="step-pills">
+                <span class="tag-chip">Read-Only Guard</span>
+                <span class="tag-chip">No shell=True</span>
+                <span class="tag-chip">XSS-Safe HTML</span>
+                <span class="tag-chip">Windows SID</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="sticky-visual-col">
+            <div class="sticky-frame">
+              <div class="sticky-frame-head">
+                <span id="sticky-frame-label">winaudit/reports/relatorio_risco.html</span>
+                <span style="color:var(--accent);">github.com/RuanDeivi/WinAudit</span>
+              </div>
+
+              <!-- View 1: Real HTML Report Screenshot -->
+              <div class="sticky-view is-active" data-story-view="report">
+                <div class="zoomable-img-wrap" data-lightbox-src="assets/images/winaudit.png" data-lightbox-caption="WinAudit — Relatório HTML real com score 79/100 e recomendações priorizadas">
+                  <img src="assets/images/winaudit.png" alt="Captura real do relatório HTML do WinAudit mostrando nota 79 de 100 e recomendações de segurança" loading="lazy" />
+                  <span class="zoom-hint">Ampliar imagem ↗</span>
+                </div>
+              </div>
+
+              <!-- View 2: Real Terminal Screenshot -->
+              <div class="sticky-view" data-story-view="terminal">
+                <div class="zoomable-img-wrap" data-lightbox-src="assets/images/winaudit-terminal.png" data-lightbox-caption="WinAudit — Execução real dos módulos Defender e Firewall no terminal">
+                  <img src="assets/images/winaudit-terminal.png" alt="Captura real do terminal executando o WinAudit em Python" loading="lazy" />
+                  <span class="zoom-hint">Ampliar imagem ↗</span>
+                </div>
+              </div>
+
+              <!-- View 3: Real core.py Security Guard Code -->
+              <div class="sticky-view" data-story-view="security">
+                <pre class="code-showcase"><code><span class="c-cmt"># core.py — Trava somente-leitura real do WinAudit</span>
+_FORBIDDEN = re.compile(
+    <span class="c-str">r"\b(Set|Remove|New|Stop|Start|Restart|Enable|Disable|"</span>
+    <span class="c-str">r"Add|Clear|Install|Uninstall|Update|Out-File)-"</span>,
+    re.IGNORECASE,
+)
+
+<span class="c-kw">def</span> <span class="c-fn">run_powershell</span>(script: str, timeout: int = 30):
+    <span class="c-kw">if</span> _FORBIDDEN.search(script):
+        <span class="c-kw">raise</span> <span class="c-err">UnsafeCommandError</span>(
+            <span class="c-str">"Comando recusado: verbo de modificação detectado."</span>
+        )
+
+    <span class="c-cmt"># Sem shell=True + timeout obrigatório + UTF-8</span>
+    result = subprocess.run(
+        [<span class="c-str">"powershell"</span>, <span class="c-str">"-NoProfile"</span>, <span class="c-str">"-Command"</span>, script],
+        capture_output=<span class="c-kw">True</span>, text=<span class="c-kw">True</span>, timeout=timeout
+    )</code></pre>
+              </div>
+
+              <div class="sticky-frame-foot">
+                <span style="font-size:0.84rem; color:var(--text-secondary);">Código aberto documentado com README completo</span>
+                <a class="btn btn-primary btn-sm" href="https://github.com/RuanDeivi/WinAudit" target="_blank" rel="noopener">
+                  Ver Repositório WinAudit ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Secondary Real Projects Bento -->
+        <div class="projects-bento">
+          <article class="spotlight-card project-card reveal">
+            <div class="project-card-media zoomable-img-wrap" data-lightbox-src="assets/images/helpdesk-api.png" data-lightbox-caption="Help Desk API — Documentação interativa Swagger UI (FastAPI + SQLite + Pydantic)">
+              <img src="assets/images/helpdesk-api.png" alt="Swagger UI da Help Desk API desenvolvida em FastAPI" loading="lazy" />
+              <span class="zoom-hint">Ampliar Swagger ↗</span>
+            </div>
+            <div class="project-card-head">
+              <div>
+                <span class="step-badge" style="margin-bottom:4px;">BACKEND &amp; SERVICE DESK</span>
+                <h3>Help Desk API</h3>
+              </div>
+            </div>
+            <p>
+              API REST completa para gestão de chamados de suporte (criar, listar, buscar e atualizar tickets),
+              com controle de status, níveis de prioridade, persistência em SQLite, validação rigorosa via Pydantic
+              e documentação automática Swagger/OpenAPI.
+            </p>
+            <div class="step-pills" style="margin-top:0;">
+              <span class="tag-chip">Python</span>
+              <span class="tag-chip">FastAPI</span>
+              <span class="tag-chip">SQLite</span>
+              <span class="tag-chip">Pydantic</span>
+              <span class="tag-chip">Swagger</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-glass btn-sm" href="https://github.com/RuanDeivi/helpdesk-api" target="_blank" rel="noopener">
+                Código no GitHub ↗
+              </a>
+            </div>
+          </article>
+
+          <article class="spotlight-card project-card reveal reveal-delay-1">
+            <div class="project-card-media">
+              <div class="infra-blueprint" aria-label="Resumo técnico de Infraestrutura, Redes e CFTV">
+                <div class="bp-node">
+                  <span>CAMADA 1–3 · REDES</span>
+                  <strong>Roteadores, Switches &amp; Cabeamento Estruturado</strong>
+                </div>
+                <div class="bp-node">
+                  <span>SEGURANÇA ELETRÔNICA</span>
+                  <strong>CFTV IP/Analógico · DVR/NVR &amp; Acesso Remoto</strong>
+                </div>
+                <div class="bp-node">
+                  <span>SERVICE DESK</span>
+                  <strong>Suporte N1/N2 · Conectividade, Acessos &amp; E-mail</strong>
+                </div>
+                <div class="bp-node">
+                  <span>HARDWARE &amp; SO</span>
+                  <strong>Manutenção Preventiva/Corretiva · Windows &amp; Linux</strong>
+                </div>
+              </div>
+            </div>
+            <div class="project-card-head">
+              <div>
+                <span class="step-badge" style="margin-bottom:4px;">OPERAÇÃO REAL EM CAMPO</span>
+                <h3>Infraestrutura, Redes &amp; CFTV na Prática</h3>
+              </div>
+            </div>
+            <p>
+              Experiência prática como Técnico Eletrônico de Suporte e Segurança (06/2025 – 03/2026) conectando
+              infraestrutura física e atendimento ao usuário final: da conectorização do cabo até o diagnóstico de rede,
+              monitoramento remoto e manutenção de estações Windows/Linux.
+            </p>
+            <div class="step-pills" style="margin-top:0;">
+              <span class="tag-chip">Redes Locais</span>
+              <span class="tag-chip">CFTV IP</span>
+              <span class="tag-chip">Suporte N1/N2</span>
+              <span class="tag-chip">Windows &amp; Linux</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-glass btn-sm" href="#experiencia">Ver experiência detalhada ↓</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         COMPETÊNCIAS TÉCNICAS (SPOTLIGHT BENTO MATRIX)
+         ==================================================================== -->
+    <section class="section lit-section" id="competencias">
+      <div class="section-horizon" aria-hidden="true">
+        <span class="horizon-node"></span>
+      </div>
+
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">// ARSENAL TÉCNICO</span>
+          <h2 class="section-title">Base multidisciplinar construída para SOC, Infra e Suporte</h2>
+          <p class="section-desc">
+            Competências alinhadas exatamente ao meu currículo, combinando segurança defensiva, redes, sistemas operacionais e automação.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="spotlight-card skill-pillar reveal">
+            <div class="skill-pillar-top">
+              <div class="role-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <span class="skill-pillar-sub">PILAR 01 · DEFESA</span>
+                <h3>Cyber Segurança &amp; SOC</h3>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-pill">Hacker Ético (Cisco)</span>
+              <span class="skill-pill">Auditoria Windows</span>
+              <span class="skill-pill">Noções de Firewall</span>
+              <span class="skill-pill">Análise de Portas &amp; Processos</span>
+              <span class="skill-pill">Política de Senhas &amp; SIDs</span>
+              <span class="skill-pill">Segurança da Informação</span>
+            </div>
+          </article>
+
+          <article class="spotlight-card skill-pillar reveal reveal-delay-1">
+            <div class="skill-pillar-top">
+              <div class="role-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+              </div>
+              <div>
+                <span class="skill-pillar-sub">PILAR 02 · CONECTIVIDADE</span>
+                <h3>Infraestrutura &amp; Redes</h3>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-pill">Roteadores &amp; Switches</span>
+              <span class="skill-pill">Cabeamento Estruturado</span>
+              <span class="skill-pill">CFTV (DVR/NVR) IP &amp; Analógico</span>
+              <span class="skill-pill">Acesso Remoto</span>
+              <span class="skill-pill">Conceitos Básicos de Redes (Cisco)</span>
+              <span class="skill-pill">Diagnóstico de Conectividade</span>
+            </div>
+          </article>
+
+          <article class="spotlight-card skill-pillar reveal">
+            <div class="skill-pillar-top">
+              <div class="role-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              </div>
+              <div>
+                <span class="skill-pillar-sub">PILAR 03 · OPERAÇÃO</span>
+                <h3>Suporte, Sistemas &amp; Hardware</h3>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-pill">Suporte N1/N2 · Service Desk</span>
+              <span class="skill-pill">Diagnóstico de Falhas</span>
+              <span class="skill-pill">Atendimento ao Usuário Final</span>
+              <span class="skill-pill">Windows &amp; Linux</span>
+              <span class="skill-pill">Montagem e Manutenção de PCs</span>
+              <span class="skill-pill">Formatação e Instalação de SO</span>
+            </div>
+          </article>
+
+          <article class="spotlight-card skill-pillar reveal reveal-delay-1">
+            <div class="skill-pillar-top">
+              <div class="role-card-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div>
+                <span class="skill-pillar-sub">PILAR 04 · AUTOMAÇÃO &amp; IA</span>
+                <h3>Ferramentas &amp; Desenvolvimento</h3>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-pill">Python 3 &amp; Algoritmos</span>
+              <span class="skill-pill">PowerShell (Auditoria)</span>
+              <span class="skill-pill">FastAPI · SQLite · Pydantic</span>
+              <span class="skill-pill">Git &amp; GitHub</span>
+              <span class="skill-pill">Excel Intermediário</span>
+              <span class="skill-pill">IA &amp; Engenharia de Prompt</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         EXPERIÊNCIA PROFISSIONAL & FORMAÇÃO (LIT TIMELINE CONDUIT)
+         ==================================================================== -->
+    <section class="section lit-section" id="experiencia">
+      <div class="section-horizon" aria-hidden="true">
+        <span class="horizon-node"></span>
+      </div>
+
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">// TRAJETÓRIA &amp; FORMAÇÃO</span>
+          <h2 class="section-title">Prática técnica, liderança de equipe e graduação em T.I.</h2>
+          <p class="section-desc">
+            Cada etapa fortaleceu habilidades diretamente transferíveis para ambientes críticos de T.I.:
+            resolução de falhas, liderança sob metas, atendimento e disciplina técnica.
+          </p>
+        </div>
+
+        <div class="timeline-wrap">
+          <article class="spotlight-card timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-head">
+              <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+              <span class="timeline-date">2026 – 2028 · Em andamento</span>
+            </div>
+            <p class="timeline-org">Universidade Cruzeiro do Sul · Ensino Superior</p>
+            <ul class="timeline-bullets">
+              <li><strong>Foco atual:</strong> engenharia de software, lógica de programação, Python, bancos de dados, arquitetura de sistemas e automação aplicada à segurança e infraestrutura.</li>
+              <li><strong>Complemento:</strong> Inglês Básico (Escola Start Pro) e Ensino Médio Completo (E.E. Visconde de Itaúna).</li>
+            </ul>
+          </article>
+
+          <article class="spotlight-card timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-head">
+              <h3>Técnico Eletrônico – Suporte e Segurança</h3>
+              <span class="timeline-date">06/2025 – 03/2026</span>
+            </div>
+            <p class="timeline-org">Atuação prática em Redes, CFTV, Suporte N1/N2 e Hardware</p>
+            <ul class="timeline-bullets">
+              <li><strong>Redes:</strong> instalação, conectorização e configuração de redes locais com roteadores, switches e cabeamento estruturado.</li>
+              <li><strong>CFTV:</strong> implantação e manutenção de câmeras IP e analógicas, DVR/NVR e monitoramento remoto.</li>
+              <li><strong>Suporte N1/N2:</strong> atendimento a usuários finais em falhas de conectividade, acessos e e-mails corporativos.</li>
+              <li><strong>Hardware e SO:</strong> manutenção preventiva e corretiva de computadores, troca de peças e formatação de Windows/Linux.</li>
+            </ul>
+          </article>
+
+          <article class="spotlight-card timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-head">
+              <h3>Líder de Produção / Operações</h3>
+              <span class="timeline-date">07/2022 – 12/2022</span>
+            </div>
+            <p class="timeline-org">Hiper Holding Ltda</p>
+            <ul class="timeline-bullets">
+              <li><strong>Liderança direta:</strong> gestão de equipe operacional com controle de qualidade e cumprimento rigoroso de metas e prazos.</li>
+              <li><strong>Processos &amp; Dados:</strong> organização de fluxos produtivos e elaboração de relatórios de produtividade — base sólida para indicadores e SLA em T.I.</li>
+            </ul>
+          </article>
+
+          <article class="spotlight-card timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-head">
+              <h3>Analista Operacional / Atendimento</h3>
+              <span class="timeline-date">08/2020 – 01/2022</span>
+            </div>
+            <p class="timeline-org">Triggy Associados</p>
+            <ul class="timeline-bullets">
+              <li><strong>Sistemas &amp; OS:</strong> suporte operacional a sistemas de PDV/faturamento e controle de ordens de serviço.</li>
+              <li><strong>Operação &amp; Cliente:</strong> gestão de estoque, conciliação de delivery, atendimento ao cliente e rotinas administrativas.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         12 CURSOS E CERTIFICAÇÕES (FILTERABLE SPOTLIGHT GRID)
+         ==================================================================== -->
+    <section class="section lit-section" id="certificacoes">
+      <div class="section-horizon" aria-hidden="true">
+        <span class="horizon-node"></span>
+      </div>
+
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">// FORMAÇÃO CONTÍNUA · 12 CURSOS CONCLUÍDOS</span>
+          <h2 class="section-title">Trilha estruturada em Cibersegurança, Redes, Suporte e IA</h2>
+          <p class="section-desc">
+            Estudo direcionado em instituições reconhecidas pelo mercado — Cisco Networking Academy, Fundação Bradesco, Santander Open Academy e Cruzeiro do Sul.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filtrar cursos por área">
+          <button class="filter-btn is-active" type="button" data-cert-filter="all">Todas (12)</button>
+          <button class="filter-btn" type="button" data-cert-filter="cyber">Cyber &amp; SOC (3)</button>
+          <button class="filter-btn" type="button" data-cert-filter="infra">Redes &amp; Infra (4)</button>
+          <button class="filter-btn" type="button" data-cert-filter="dev">Python, IA &amp; Gestão (5)</button>
+        </div>
+
+        <div class="certs-grid">
+          <article class="spotlight-card cert-card reveal" data-cert-cat="cyber">
+            <div class="cert-top"><span class="cert-org">Cisco Networking Academy</span><span class="cert-cat">Cyber &amp; SOC</span></div>
+            <h3>Hacker Ético</h3>
+            <p>Metodologias ofensivas e defensivas, avaliação de vulnerabilidades, vetores de ataque e postura de segurança.</p>
+          </article>
+
+          <article class="spotlight-card cert-card reveal" data-cert-cat="cyber">
+            <div class="cert-top"><span class="cert-org">Cisco Networking Academy</span><span class="cert-cat">Cyber &amp; SOC</span></div>
+            <h3>Introdução a Cyber Segurança</h3>
+            <p>Fundamentos de proteção de dados, ameaças digitais, controles defensivos e atuação em operações de segurança.</p>
+          </article>
+
+          <article class="spotlight-card cert-card reveal" data-cert-cat="cyber">
+            <div class="cert-top"><span class="cert-org">Fundação Bradesco</span><span class="cert-cat">Cyber &amp; SOC</span></div>
+            <h3>Segurança da Informação</h3>
+            <p>Pilares CID (Confidencialidade, Integridade e Disponibilidade), boas práticas corporativas e mitigação de riscos.</p>
+          </article>
+
+          <article class="spotlight-card cert-card reveal" data-cert-cat="infra">
+            <div class="cert-top"><span class="cert-org">Cisco Networking Academy</span><span class="cert-cat">Redes &amp; Infra</span></div>
+            <h3>Conceitos Básicos de Redes</h3>
+            <p>Modelo OSI/TCP-IP, endereçamento IP, roteamento, switching, protocolos e conectividade corporativa.</p>
+          </article>
+
+          <article class="spotlight-card cert-card reveal" data-cert-cat="infra">
+            <div class="cert-top"><span class="cert-org">Cisco Networking Academy</span><span class="cert-cat">Redes &amp; Infra</span></div>
+            <h3>Suporte e Atualização de Hardware</h3>
+            <p>Arquitetura de computadores, diagnóstico físico, upgrades seguros e manutenção preventiva/corretiva.</p>
+          </article>
+
+          <article class="spotlight-card cert-card reveal" data-cert-cat="infra">
+            <div class="cert-top"><span class="cert-org">Cisco Networking Academy</span><span class="cert-cat">Redes &amp; Infra</span></div>
+            <h3>Suporte ao Cliente de TI</h3>
+            <p>Atendimento técnico estruturado, comunicação clara, troubleshooting e boas práticas de Service Desk N1/N2.</p>
+          </article>
+
+          <article class="spotlight-card cert-card reveal" data-cert-cat="infra">
+            <div class="cert-top"><span class="cert-org">Fundação Bradesco</span><span class="cert-cat">Redes &amp; Infra</span></div>
+            <h3>Fundamentos de Hardware e Software</h3>
+            <p>Base sólida de sistemas operacionais, componentes internos e diagnóstico integrado.</p>
+          </article>
+
+          <article class="spotlight-card cert-card reveal" data-cert-cat="dev">
+            <div class="cert-top"><span class="cert-org">Fundação Bradesco</span><span class="cert-cat">Python &amp; Dev</span></div>
+            <h3>Programação Básica em Python</h3>
+            <p>Lógica, estruturas de dados e automação — base aplicada diretamente no WinAudit e na Help Desk API.</p>
+          </article>
+
+          <article class="spotlight-card cert-card reveal" data-cert-cat="dev">
+            <div class="cert-top"><span class="cert-org">Cruzeiro do Sul</span><span class="cert-cat">IA Aplicada</span></div>
+            <h3>Engenharia de Prompt &amp; IA</h3>
+            <p>Uso estratégico de IA generativa para acelerar análises técnicas, documentação e produtividade em T.I.</p>
+          </article>
+
+          <article class="spotlight-card cert-card reveal" data-cert-cat="dev">
+            <div class="cert-top"><span class="cert-org">Santander Open Academy</span><span class="cert-cat">IA Aplicada</span></div>
+            <h3>Domine a IA com Gemini</h3>
+            <p>Aplicação prática de modelos Gemini em fluxos de trabalho, síntese de relatórios e apoio técnico.</p>
+          </article>
+
+          <article class="spotlight-card cert-card reveal" data-cert-cat="dev">
+            <div class="cert-top"><span class="cert-org">Fundação Bradesco</span><span class="cert-cat">Gestão T.I.</span></div>
+            <h3>Projetos de TI</h3>
+            <p>Planejamento, escopo, organização de entregas e acompanhamento de demandas tecnológicas.</p>
+          </article>
+
+          <article class="spotlight-card cert-card reveal" data-cert-cat="dev">
+            <div class="cert-top"><span class="cert-org">S.O.S. Tecnologia</span><span class="cert-cat">Produtividade</span></div>
+            <h3>Excel Intermediário</h3>
+            <p>Planilhas operacionais, análise de dados, fórmulas e relatórios de controle de chamados e produtividade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         MICRO-LABORATÓRIO INTERATIVO: PLAYBOOK SOC N1 & INFRA
+         ==================================================================== -->
+    <section class="section lit-section" id="triagem">
+      <div class="section-horizon" aria-hidden="true">
+        <span class="horizon-node"></span>
+      </div>
+
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">// RACIOCÍNIO OPERACIONAL NA PRÁTICA</span>
+          <h2 class="section-title">Como eu analiso e respondo a alertas reais</h2>
+          <p class="section-desc">
+            Clique em um cenário abaixo para ver meu processo estruturado de diagnóstico, contenção e registro em SOC N1 e Infraestrutura.
+          </p>
+        </div>
+
+        <div class="spotlight-card triage-shell reveal">
+          <div class="triage-layout">
+            <div class="triage-scenarios">
+              <button class="triage-btn is-active" type="button" data-triage="smb">
+                <div class="triage-btn-meta"><span>CENÁRIO 01 · HARDENING</span><span>WIN-AUDIT</span></div>
+                <strong>Portas 135/139/445 (SMB) expostas em estação Windows</strong>
+              </button>
+
+              <button class="triage-btn" type="button" data-triage="network">
+                <div class="triage-btn-meta"><span>CENÁRIO 02 · INFRA N1/N2</span><span>CONECTIVIDADE</span></div>
+                <strong>Estação sem acesso à rede corporativa e e-mail</strong>
+              </button>
+
+              <button class="triage-btn" type="button" data-triage="process">
+                <div class="triage-btn-meta"><span>CENÁRIO 03 · SOC N1</span><span>ENDPOINT</span></div>
+                <strong>Processo incomum executando em C:\Users\Public\</strong>
+              </button>
+            </div>
+
+            <div class="triage-output" aria-live="polite">
+              <div class="triage-output-head">
+                <strong id="triage-title" style="font-family:var(--font-display); font-size:1.05rem;"></strong>
+                <span class="sev-tag sev-tag--warn" id="triage-badge"></span>
+              </div>
+              <ol class="triage-steps" id="triage-steps"></ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         CONTATO & HORIZON FOOTER
+         ==================================================================== -->
+    <section class="contact-section lit-section" id="contato">
+      <div class="section-horizon" aria-hidden="true">
+        <span class="horizon-node"></span>
+      </div>
+      <div class="footer-horizon-glow" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="spotlight-card contact-card reveal">
+          <div>
+            <div class="profile-row">
+              <div class="profile-photo">
+                <img src="assets/images/foto.jpg" alt="Foto profissional de Ruan Deivisson" />
+              </div>
+              <div class="profile-info">
+                <h3>Ruan Deivisson Batista</h3>
+                <p>Cyber Segurança · Analista SOC Jr · Infraestrutura Jr · Estágio T.I.</p>
+              </div>
+            </div>
+
+            <p style="color:var(--text-secondary); font-size:0.96rem; line-height:1.7;">
+              Buscando uma oportunidade para contribuir com energia, disciplina e base técnica sólida em
+              <strong style="color:var(--text-primary);">SOC Jr, Infraestrutura Jr ou Estágio em T.I.</strong>
+              Se você procura alguém que estuda forte, constrói projetos reais e entrega com responsabilidade, vamos conversar.
+            </p>
+
+            <div class="meta-chips">
+              <span class="tag-chip">São Bernardo do Campo - SP</span>
+              <span class="tag-chip">24 anos</span>
+              <span class="tag-chip">CNH A e B</span>
+              <span class="tag-chip">Presencial · Híbrido · Remoto</span>
+            </div>
+          </div>
+
+          <div class="contact-actions-col">
+            <div class="contact-row">
+              <div>
+                <span class="contact-row-label">E-mail Direto</span>
+                <a class="contact-row-val" href="mailto:ruandeivisson13@outlook.com">ruandeivisson13@outlook.com</a>
+              </div>
+              <button class="btn btn-glass btn-sm" type="button" data-copy="ruandeivisson13@outlook.com">Copiar</button>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <span class="contact-row-label">WhatsApp / Telefone</span>
+                <a class="contact-row-val" href="https://wa.me/5511913596201" target="_blank" rel="noopener">(11) 91359-6201</a>
+              </div>
+              <button class="btn btn-glass btn-sm" type="button" data-copy="(11) 91359-6201">Copiar</button>
+            </div>
+
+            <div>
+              <span class="contact-row-label" style="margin-bottom:8px;">Iniciar conversa rápida por vaga (WhatsApp)</span>
+              <div class="wa-chips">
+                <a class="wa-chip" href="https://wa.me/5511913596201?text=Ol%C3%A1%20Ruan!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20vaga%20de%20Analista%20SOC%20Jr." target="_blank" rel="noopener">Vaga SOC Jr ↗</a>
+                <a class="wa-chip" href="https://wa.me/5511913596201?text=Ol%C3%A1%20Ruan!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20vaga%20de%20Infraestrutura%20%2F%20Suporte%20Jr." target="_blank" rel="noopener">Vaga Infra Jr ↗</a>
+                <a class="wa-chip" href="https://wa.me/5511913596201?text=Ol%C3%A1%20Ruan!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20vaga%20de%20Est%C3%A1gio%20em%20T.I." target="_blank" rel="noopener">Vaga Estágio T.I. ↗</a>
+              </div>
+            </div>
+
+            <div class="social-row">
+              <a class="btn btn-primary btn-sm" href="cv.html">Abrir Currículo PDF</a>
+              <a class="btn btn-glass btn-sm" href="https://www.linkedin.com/in/ruan-batista-0547a6367/" target="_blank" rel="noopener">LinkedIn ↗</a>
+              <a class="btn btn-glass btn-sm" href="https://github.com/RuanDeivi" target="_blank" rel="noopener">GitHub (@RuanDeivi) ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <footer class="site-footer">
+          <span>© 2026 Ruan Deivisson Batista · Cyber Segurança, SOC &amp; Infraestrutura</span>
+          <span>WinAudit &amp; Help Desk API · Feito com HTML5, CSS3 &amp; Scroll Lighting Engine</span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Image Zoom Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visualização ampliada de imagem">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <span id="lightbox-caption">Prévia do projeto</span>
+        <button class="lightbox-close" id="lightbox-close" type="button">Fechar [ESC]</button>
+      </div>
+      <img id="lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,426 @@
+/* ==========================================================================
+   VOLUMETRIC SCROLL LIGHTING ENGINE
+   Inspired by SaaS Scroll Animation Lighting Effects (Figma / Webflow / Linear)
+   ========================================================================== */
+
+/* Top Scroll Progress Filament */
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  z-index: 120;
+  pointer-events: none;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.scroll-progress-fill {
+  height: 100%;
+  width: 100%;
+  transform-origin: left center;
+  transform: scaleX(var(--scroll-progress));
+  background: linear-gradient(
+    90deg,
+    rgba(var(--beam-2-rgb), 0.7),
+    rgb(var(--beam-rgb)),
+    #ffffff
+  );
+  box-shadow: 0 0 14px rgba(var(--beam-rgb), 0.95), 0 0 32px rgba(var(--beam-rgb), 0.55);
+  will-change: transform;
+}
+
+/* Ambient Particle Canvas */
+#ambient-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.55;
+}
+
+/* Illuminated Subtle Engineering Grid (revealed under light sources) */
+.ambient-grid {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(
+    ellipse 75% 58% at 50% 18%,
+    rgba(0, 0, 0, 0.85) 0%,
+    rgba(0, 0, 0, 0.25) 55%,
+    transparent 100%
+  );
+  -webkit-mask-image: radial-gradient(
+    ellipse 75% 58% at 50% 18%,
+    rgba(0, 0, 0, 0.85) 0%,
+    rgba(0, 0, 0, 0.25) 55%,
+    transparent 100%
+  );
+}
+
+/* ==========================================================================
+   HERO CONIC LAMP BEAM — The Signature Volumetric Top Lighting Effect
+   ========================================================================== */
+.hero-lamp {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1240px, 100vw);
+  height: 680px;
+  pointer-events: none;
+  z-index: 1;
+  overflow: visible;
+  opacity: var(--beam-opacity);
+  will-change: transform, opacity;
+}
+
+/* Razor-sharp glowing filament line at the top */
+.hero-lamp__filament {
+  position: absolute;
+  top: 74px;
+  left: 50%;
+  transform: translateX(-50%) scaleX(var(--beam-spread));
+  width: min(560px, 76vw);
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(var(--beam-rgb), 0.65) 18%,
+    #e2fffd 50%,
+    rgba(var(--beam-rgb), 0.65) 82%,
+    transparent 100%
+  );
+  box-shadow:
+    0 0 18px 2px rgba(var(--beam-rgb), 0.85),
+    0 0 60px 8px rgba(var(--beam-rgb), 0.45),
+    0 12px 90px 18px rgba(var(--beam-2-rgb), 0.35);
+  transition: background 0.5s var(--ease-smooth), box-shadow 0.5s var(--ease-smooth);
+  will-change: transform;
+}
+
+/* Left & Right Volumetric Conic Light Cones (mix-blend-mode: screen) */
+.hero-lamp__cone-left,
+.hero-lamp__cone-right {
+  position: absolute;
+  top: 74px;
+  width: 50%;
+  height: 460px;
+  mix-blend-mode: screen;
+  filter: blur(22px);
+  transform-origin: top center;
+  will-change: transform, opacity;
+}
+
+.hero-lamp__cone-left {
+  right: 50%;
+  background: conic-gradient(
+    from 72deg at 100% 0%,
+    rgba(var(--beam-rgb), 0.52) 0deg,
+    rgba(var(--beam-2-rgb), 0.22) 32deg,
+    transparent 64deg
+  );
+  transform: scaleX(var(--beam-spread));
+}
+
+.hero-lamp__cone-right {
+  left: 50%;
+  background: conic-gradient(
+    from 288deg at 0% 0%,
+    transparent 296deg,
+    rgba(var(--beam-2-rgb), 0.22) 328deg,
+    rgba(var(--beam-rgb), 0.52) 360deg
+  );
+  transform: scaleX(var(--beam-spread));
+}
+
+/* Soft Volumetric Core Halo */
+.hero-lamp__halo {
+  position: absolute;
+  top: 52px;
+  left: 50%;
+  transform: translateX(-50%) scale(var(--beam-spread));
+  width: min(760px, 90vw);
+  height: 360px;
+  background: radial-gradient(
+    ellipse 55% 65% at 50% 8%,
+    rgba(var(--beam-rgb), 0.36) 0%,
+    rgba(var(--beam-2-rgb), 0.16) 44%,
+    transparent 76%
+  );
+  filter: blur(36px);
+  mix-blend-mode: screen;
+  will-change: transform;
+}
+
+/* ==========================================================================
+   3D SCROLL-ILLUMINATED SHOWCASE STAGE (SaaS App Tilt -> Flat Lock)
+   ========================================================================== */
+.showcase-stage-wrap {
+  position: relative;
+  perspective: 1500px;
+  margin-top: 56px;
+  z-index: 4;
+}
+
+/* Backlight orb behind the showcase that intensifies on scroll */
+.showcase-backlight {
+  position: absolute;
+  top: -64px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 88%;
+  height: 260px;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse at 50% 50%,
+    rgba(var(--beam-rgb), 0.55) 0%,
+    rgba(var(--beam-2-rgb), 0.26) 48%,
+    transparent 74%
+  );
+  filter: blur(68px);
+  opacity: var(--stage-glow);
+  pointer-events: none;
+  mix-blend-mode: screen;
+  z-index: 0;
+  will-change: opacity, transform;
+}
+
+.showcase-stage {
+  position: relative;
+  z-index: 2;
+  transform-origin: center top;
+  transform: rotateX(var(--stage-tilt)) scale(var(--stage-scale));
+  border-radius: var(--radius-xl);
+  background: linear-gradient(180deg, rgba(14, 22, 38, 0.94) 0%, rgba(7, 11, 20, 0.97) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: var(--shadow-stage);
+  overflow: hidden;
+  will-change: transform;
+}
+
+/* Illuminated Top Rim Edge on the Showcase Window */
+.showcase-stage::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 8%;
+  right: 8%;
+  height: 1.5px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(var(--beam-rgb), 0.85) 35%,
+    #ffffff 50%,
+    rgba(var(--beam-rgb), 0.85) 65%,
+    transparent
+  );
+  opacity: calc(0.35 + var(--stage-glow) * 0.65);
+  box-shadow: 0 0 24px rgba(var(--beam-rgb), 0.85);
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* ==========================================================================
+   SECTION HORIZON RIM LIGHTS (Ignite as you scroll to each section)
+   ========================================================================== */
+.lit-section {
+  position: relative;
+  --section-light: 0;
+}
+
+.section-horizon {
+  position: relative;
+  width: 100%;
+  height: 1px;
+  margin-bottom: 64px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.08) 20%,
+    rgba(var(--beam-rgb), calc(0.2 + var(--section-light) * 0.7)) 50%,
+    rgba(255, 255, 255, 0.08) 80%,
+    transparent 100%
+  );
+  overflow: visible;
+}
+
+.section-horizon::after {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 50%;
+  transform: translateX(-50%) scaleX(calc(0.35 + var(--section-light) * 0.65));
+  width: min(440px, 72vw);
+  height: 120px;
+  background: radial-gradient(
+    ellipse 60% 45% at 50% 0%,
+    rgba(var(--beam-rgb), calc(0.06 + var(--section-light) * 0.24)) 0%,
+    rgba(var(--beam-2-rgb), calc(0.02 + var(--section-light) * 0.08)) 48%,
+    transparent 80%
+  );
+  pointer-events: none;
+  filter: blur(18px);
+  mix-blend-mode: screen;
+  transition: transform 0.6s var(--ease-out-expo);
+}
+
+/* Glowing Node Pill centered on the horizon */
+.horizon-node {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgb(var(--beam-rgb));
+  box-shadow:
+    0 0 12px rgba(var(--beam-rgb), calc(0.3 + var(--section-light) * 0.7)),
+    0 0 28px rgba(var(--beam-rgb), calc(0.15 + var(--section-light) * 0.55));
+  opacity: calc(0.35 + var(--section-light) * 0.65);
+}
+
+/* ==========================================================================
+   CURSOR-TRACKING SPOTLIGHT BENTO CARDS (Linear / Raycast Glow Effect)
+   ========================================================================== */
+.spotlight-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, rgba(15, 23, 40, 0.78) 0%, rgba(9, 14, 25, 0.88) 100%);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  transition:
+    border-color 0.35s var(--ease-smooth),
+    transform 0.35s var(--ease-out-expo),
+    box-shadow 0.35s var(--ease-smooth);
+  --mx: 50%;
+  --my: 0%;
+}
+
+/* Surface radial light following cursor */
+.spotlight-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    420px circle at var(--mx) var(--my),
+    rgba(var(--beam-rgb), 0.14),
+    rgba(var(--beam-2-rgb), 0.04) 45%,
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.35s var(--ease-smooth);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Specular border highlight following cursor */
+.spotlight-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: radial-gradient(
+    320px circle at var(--mx) var(--my),
+    rgba(var(--beam-rgb), 0.72),
+    rgba(var(--beam-2-rgb), 0.25) 45%,
+    transparent 72%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.35s var(--ease-smooth);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.spotlight-card:hover {
+  border-color: rgba(var(--beam-rgb), 0.24);
+  transform: translateY(-2px);
+}
+
+.spotlight-card:hover::before,
+.spotlight-card:hover::after {
+  opacity: 1;
+}
+
+.spotlight-card > * {
+  position: relative;
+  z-index: 3;
+}
+
+/* ==========================================================================
+   SCROLL REVEAL MOTION (Fade + Lift + Glow Settle)
+   ========================================================================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 0.75s var(--ease-out-expo),
+    transform 0.75s var(--ease-out-expo);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 0.08s; }
+.reveal-delay-2 { transition-delay: 0.16s; }
+.reveal-delay-3 { transition-delay: 0.24s; }
+
+/* Bottom Horizon Glow for Contact Footer */
+.footer-horizon-glow {
+  position: absolute;
+  bottom: -140px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1000px, 100vw);
+  height: 360px;
+  background: radial-gradient(
+    ellipse 58% 60% at 50% 80%,
+    rgba(var(--beam-rgb), 0.3) 0%,
+    rgba(var(--beam-2-rgb), 0.14) 45%,
+    transparent 75%
+  );
+  filter: blur(55px);
+  pointer-events: none;
+  mix-blend-mode: screen;
+  z-index: 0;
+}
+
+/* Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .showcase-stage {
+    transform: none !important;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .hero-lamp__filament,
+  .hero-lamp__cone-left,
+  .hero-lamp__cone-right,
+  .hero-lamp__halo {
+    transform: none !important;
+  }
+  #ambient-canvas {
+    display: none;
+  }
+}
