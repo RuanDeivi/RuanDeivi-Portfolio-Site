@@ -1,86 +1,65 @@
 /* ==========================================================================
-   DESIGN TOKENS — Ruan Deivisson · Cyber Security & Infra Portfolio
-   Aesthetic: Obsidian Dark + Volumetric Scroll Lighting (SaaS Showcase)
+   DESIGN TOKENS — Ruan Deivisson · RedSun Solar Lighting Format
+   Faithful to the Pinterest Reference: Obsidian Black + Fiery Orange Eclipse
    ========================================================================== */
 
 :root {
-  /* Core Void & Glass Surfaces */
-  --bg-void: #04070d;
-  --bg-deep: #070b14;
-  --bg-surface: #0b111e;
-  --bg-surface-2: #10192b;
-  --bg-glass: rgba(11, 17, 30, 0.72);
-  --bg-glass-strong: rgba(8, 13, 24, 0.88);
+  /* Pure Obsidian & Charcoal Surfaces */
+  --bg-void: #050608;
+  --bg-deep: #07080b;
+  --bg-card: #0c0e13;
+  --bg-card-2: #11141b;
+  --bg-card-hover: #151822;
+  --bg-glass: rgba(12, 14, 19, 0.78);
 
-  /* Text Hierarchy (WCAG AA/AAA verified on #04070d / #0b111e) */
-  --text-primary: #f1f5f9;
-  --text-secondary: #94a3b8;
-  --text-muted: #64748b;
+  /* Typography Colors */
+  --text-primary: #ffffff;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
 
-  /* Dynamic Lighting Accents (shiftable by role/section) */
-  --beam-rgb: 20, 226, 210;       /* Electric Cyber Teal */
-  --beam-2-rgb: 59, 130, 246;     /* Electric Cobalt Blue */
-  --beam-3-rgb: 16, 185, 129;     /* Verified Emerald */
-  --accent: #14e2d2;
-  --accent-strong: #2dd4bf;
-  --accent-cobalt: #3b82f6;
-  --accent-emerald: #10b981;
-  --accent-amber: #f59e0b;
-  --accent-danger: #f43f5e;
+  /* Signature RedSun Solar Orange / Amber / White-Hot Lighting */
+  --solar-rgb: 255, 85, 0;         /* #FF5500 Fiery Orange */
+  --solar-2-rgb: 251, 146, 60;     /* #FB923C Warm Amber */
+  --solar-hot-rgb: 255, 247, 237;  /* #FFF7ED White-Hot Core */
 
-  /* Borders & Specular Highlights */
-  --border-subtle: rgba(255, 255, 255, 0.08);
-  --border-hover: rgba(var(--beam-rgb), 0.36);
-  --specular-top: rgba(255, 255, 255, 0.14);
+  --orange: #ff5500;
+  --orange-bright: #ff6b1a;
+  --amber: #fb923c;
+  --hot-white: #fff7ed;
 
-  /* Typography */
-  --font-display: 'Space Grotesk', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  /* Subtle Semantic Dashboard Sparkline Colors */
+  --green: #22c55e;
+  --cyan: #38bdf8;
+  --red: #ef4444;
 
-  /* Radius & Elevation */
+  /* Borders & Radii */
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --border-solar: rgba(255, 107, 26, 0.55);
+
   --radius-sm: 10px;
   --radius-md: 16px;
-  --radius-lg: 22px;
-  --radius-xl: 28px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
   --radius-pill: 9999px;
 
-  --shadow-card: 0 24px 60px -24px rgba(0, 0, 0, 0.75),
-                 inset 0 1px 0 var(--specular-top);
-  --shadow-stage: 0 40px 100px -20px rgba(0, 0, 0, 0.88),
-                  0 0 80px -24px rgba(var(--beam-rgb), 0.22),
-                  inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   /* Motion */
-  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
 
-  /* Scroll-Driven Lighting Live Vars (updated by js/lighting.js) */
-  --scroll-progress: 0;
-  --hero-progress: 0;
-  --beam-spread: 1;
-  --beam-opacity: 0.85;
-  --stage-tilt: 14deg;
-  --stage-scale: 0.94;
-  --stage-glow: 0.35;
+  /* Live Scroll-Driven Lighting Variables (updated 60fps by js/lighting.js) */
+  --scroll-p: 0;
+  --eclipse-scale: 1;
+  --eclipse-glow: 0.9;
+  --dash-tilt: 10deg;
+  --dash-scale: 0.96;
+  --funnel-intensity: 0.85;
 
   /* Layout */
-  --container-max: 1180px;
-  --header-h: 72px;
-}
-
-/* Role Switcher Dynamic Lighting Shifts */
-[data-active-role="soc"] {
-  --beam-rgb: 20, 226, 210;
-  --beam-2-rgb: 59, 130, 246;
-}
-
-[data-active-role="infra"] {
-  --beam-rgb: 56, 189, 248;
-  --beam-2-rgb: 99, 102, 241;
-}
-
-[data-active-role="estagio"] {
-  --beam-rgb: 16, 185, 129;
-  --beam-2-rgb: 20, 226, 210;
+  --container: 1140px;
+  --nav-h: 72px;
 }
