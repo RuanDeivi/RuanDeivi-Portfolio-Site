@@ -1217,6 +1217,19 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   border-color: rgba(255, 107, 26, 0.42);
 }
 
+.cert-item--featured {
+  border-color: rgba(255, 107, 26, 0.55);
+  background: linear-gradient(135deg, rgba(255, 85, 0, 0.12), #0a0c10 68%);
+  box-shadow: 0 0 26px -12px rgba(255, 85, 0, 0.45);
+}
+
+.cert-meta {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+}
+
 .cert-item[hidden] { display: none; }
 
 .cert-org {
