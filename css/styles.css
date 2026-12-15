@@ -214,7 +214,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
    ========================================================================== */
 .hero {
   position: relative;
-  padding: 132px 0 64px;
+  padding: 112px 0 64px;
   overflow: hidden;
 }
 
@@ -224,6 +224,67 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   margin: 0 auto;
   position: relative;
   z-index: 4;
+}
+
+/* Hero Identity Portrait with Warm Solar Halo */
+.hero-identity {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.hero-portrait-frame {
+  position: relative;
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  padding: 3px;
+  background: linear-gradient(135deg, #fff7ed 0%, #ff7a29 45%, #ff5500 100%);
+  box-shadow:
+    0 0 38px rgba(255, 85, 0, 0.55),
+    0 14px 36px rgba(0, 0, 0, 0.75);
+  transition: transform 0.35s var(--ease-expo), box-shadow 0.35s;
+  cursor: zoom-in;
+}
+
+.hero-portrait-frame:hover {
+  transform: scale(1.04);
+  box-shadow:
+    0 0 52px rgba(255, 107, 26, 0.72),
+    0 18px 42px rgba(0, 0, 0, 0.85);
+}
+
+.hero-portrait-frame img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 24%;
+  background: #0c0e13;
+}
+
+.hero-id-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 15px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 85, 0, 0.09);
+  border: 1px solid rgba(255, 107, 26, 0.32);
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  color: #fed7aa;
+}
+
+.hero-id-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 10px rgba(34, 197, 94, 0.9);
+  flex-shrink: 0;
 }
 
 .hero-title {
