@@ -465,34 +465,158 @@
         <div class="solar-card certs-panel reveal" style="margin-top:0;">
           <div class="certs-head">
             <div>
-              <h2 style="font-size:1.55rem;font-weight:700;letter-spacing:-0.02em;">Cursos e Certificações (14 concluídos · 273h)</h2>
-              <p style="font-size:0.88rem;color:var(--text-secondary);margin-top:4px;">
-                Trilha de estudos em Cibersegurança, Cloud AWS, Defesa de Endpoints, Redes, Hardware, Suporte, Python e IA — filtre por área:
+              <h2 class="certs-head-title">Cursos e Certificações</h2>
+              <p style="font-size:0.9rem;color:var(--text-secondary);margin-top:6px;">
+                Trilha de estudos em Cibersegurança, Cloud AWS, Defesa de Endpoints, Redes, Hardware, Suporte, Python e IA.
               </p>
             </div>
+            <div class="certs-stats" aria-label="Resumo de cursos e horas">
+              <div class="cert-stat-pill">
+                <span class="cert-stat-num">14</span>
+                <span class="cert-stat-label">Cursos</span>
+              </div>
+              <div class="cert-stat-pill">
+                <span class="cert-stat-num">273h</span>
+                <span class="cert-stat-label">De estudo</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="certs-toolbar">
             <div class="filter-pills" role="group" aria-label="Filtrar cursos">
-              <button class="filter-btn is-active" type="button" data-cert-filter="all">Todas (14)</button>
-              <button class="filter-btn" type="button" data-cert-filter="cyber">Cyber &amp; SOC (5)</button>
-              <button class="filter-btn" type="button" data-cert-filter="infra">Redes &amp; Infra (4)</button>
-              <button class="filter-btn" type="button" data-cert-filter="dev">Python, IA &amp; T.I. (5)</button>
+              <button class="filter-btn is-active" type="button" data-cert-filter="all">Todas <span class="filter-count">14</span></button>
+              <button class="filter-btn" type="button" data-cert-filter="cyber">Cyber &amp; SOC <span class="filter-count">5</span></button>
+              <button class="filter-btn" type="button" data-cert-filter="infra">Redes &amp; Infra <span class="filter-count">4</span></button>
+              <button class="filter-btn" type="button" data-cert-filter="dev">Python, IA &amp; T.I. <span class="filter-count">5</span></button>
             </div>
           </div>
 
           <div class="certs-grid">
-            <div class="cert-item" data-cert-cat="cyber"><div class="cert-top"><span class="cert-org">DIO &amp; AWS</span><span class="cert-hours">46h</span></div><strong>AWS - Cibersegurança</strong></div>
-            <div class="cert-item" data-cert-cat="cyber"><div class="cert-top"><span class="cert-org">Cisco Networking Academy</span><span class="cert-hours">27h</span></div><strong>Segurança de Endpoint</strong></div>
-            <div class="cert-item" data-cert-cat="cyber"><div class="cert-top"><span class="cert-org">Cisco Networking Academy</span><span class="cert-hours">70h</span></div><strong>Hacker Ético</strong></div>
-            <div class="cert-item" data-cert-cat="cyber"><div class="cert-top"><span class="cert-org">Cisco Networking Academy</span><span class="cert-hours">6h</span></div><strong>Introdução a Cyber Segurança</strong></div>
-            <div class="cert-item" data-cert-cat="cyber"><div class="cert-top"><span class="cert-org">Fundação Bradesco</span><span class="cert-hours">12h</span></div><strong>Segurança da Informação</strong></div>
-            <div class="cert-item" data-cert-cat="infra"><div class="cert-top"><span class="cert-org">Cisco Networking Academy</span><span class="cert-hours">22h</span></div><strong>Conceitos Básicos de Redes</strong></div>
-            <div class="cert-item" data-cert-cat="infra"><div class="cert-top"><span class="cert-org">Cisco Networking Academy</span><span class="cert-hours">6h</span></div><strong>Suporte e Atualização de Hardware</strong></div>
-            <div class="cert-item" data-cert-cat="infra"><div class="cert-top"><span class="cert-org">Cisco Networking Academy</span><span class="cert-hours">4h</span></div><strong>Suporte ao Cliente de TI</strong></div>
-            <div class="cert-item" data-cert-cat="infra"><div class="cert-top"><span class="cert-org">Fundação Bradesco</span><span class="cert-hours">7h</span></div><strong>Fundamentos de Hardware e Software</strong></div>
-            <div class="cert-item" data-cert-cat="dev"><div class="cert-top"><span class="cert-org">Fundação Bradesco</span><span class="cert-hours">18h</span></div><strong>Programação Básica em Python</strong></div>
-            <div class="cert-item" data-cert-cat="dev"><div class="cert-top"><span class="cert-org">Fundação Bradesco</span><span class="cert-hours">15h</span></div><strong>Projetos de TI</strong></div>
-            <div class="cert-item" data-cert-cat="dev"><div class="cert-top"><span class="cert-org">Cruzeiro do Sul</span><span class="cert-hours">2h</span></div><strong>Engenharia de Prompt &amp; IA</strong></div>
-            <div class="cert-item" data-cert-cat="dev"><div class="cert-top"><span class="cert-org">Santander Open Academy</span><span class="cert-hours">2h</span></div><strong>Domine a IA com Gemini</strong></div>
-            <div class="cert-item" data-cert-cat="dev"><div class="cert-top"><span class="cert-org">S.O.S. Tecnologia</span><span class="cert-hours">36h</span></div><strong>Excel Intermediário</strong></div>
+            <article class="cert-item" data-cert-cat="cyber">
+              <div class="cert-top">
+                <span class="cert-org">DIO &amp; AWS</span>
+                <span class="cert-hours"><span class="cert-hours-num">46</span><span class="cert-hours-unit">h</span></span>
+              </div>
+              <strong class="cert-title">AWS - Cibersegurança</strong>
+              <div class="cert-foot"><span>Cyber &amp; Cloud</span><span class="cert-index">01</span></div>
+            </article>
+
+            <article class="cert-item" data-cert-cat="cyber">
+              <div class="cert-top">
+                <span class="cert-org">Cisco Networking Academy</span>
+                <span class="cert-hours"><span class="cert-hours-num">27</span><span class="cert-hours-unit">h</span></span>
+              </div>
+              <strong class="cert-title">Segurança de Endpoint</strong>
+              <div class="cert-foot"><span>Cyber &amp; SOC</span><span class="cert-index">02</span></div>
+            </article>
+
+            <article class="cert-item" data-cert-cat="cyber">
+              <div class="cert-top">
+                <span class="cert-org">Cisco Networking Academy</span>
+                <span class="cert-hours"><span class="cert-hours-num">70</span><span class="cert-hours-unit">h</span></span>
+              </div>
+              <strong class="cert-title">Hacker Ético</strong>
+              <div class="cert-foot"><span>Cyber &amp; SOC</span><span class="cert-index">03</span></div>
+            </article>
+
+            <article class="cert-item" data-cert-cat="cyber">
+              <div class="cert-top">
+                <span class="cert-org">Cisco Networking Academy</span>
+                <span class="cert-hours"><span class="cert-hours-num">6</span><span class="cert-hours-unit">h</span></span>
+              </div>
+              <strong class="cert-title">Introdução a Cyber Segurança</strong>
+              <div class="cert-foot"><span>Cyber &amp; SOC</span><span class="cert-index">04</span></div>
+            </article>
+
+            <article class="cert-item" data-cert-cat="cyber">
+              <div class="cert-top">
+                <span class="cert-org">Fundação Bradesco</span>
+                <span class="cert-hours"><span class="cert-hours-num">12</span><span class="cert-hours-unit">h</span></span>
+              </div>
+              <strong class="cert-title">Segurança da Informação</strong>
+              <div class="cert-foot"><span>Cyber &amp; SOC</span><span class="cert-index">05</span></div>
+            </article>
+
+            <article class="cert-item" data-cert-cat="infra">
+              <div class="cert-top">
+                <span class="cert-org">Cisco Networking Academy</span>
+                <span class="cert-hours"><span class="cert-hours-num">22</span><span class="cert-hours-unit">h</span></span>
+              </div>
+              <strong class="cert-title">Conceitos Básicos de Redes</strong>
+              <div class="cert-foot"><span>Redes &amp; Infra</span><span class="cert-index">06</span></div>
+            </article>
+
+            <article class="cert-item" data-cert-cat="infra">
+              <div class="cert-top">
+                <span class="cert-org">Cisco Networking Academy</span>
+                <span class="cert-hours"><span class="cert-hours-num">6</span><span class="cert-hours-unit">h</span></span>
+              </div>
+              <strong class="cert-title">Suporte e Atualização de Hardware</strong>
+              <div class="cert-foot"><span>Redes &amp; Infra</span><span class="cert-index">07</span></div>
+            </article>
+
+            <article class="cert-item" data-cert-cat="infra">
+              <div class="cert-top">
+                <span class="cert-org">Cisco Networking Academy</span>
+                <span class="cert-hours"><span class="cert-hours-num">4</span><span class="cert-hours-unit">h</span></span>
+              </div>
+              <strong class="cert-title">Suporte ao Cliente de TI</strong>
+              <div class="cert-foot"><span>Redes &amp; Infra</span><span class="cert-index">08</span></div>
+            </article>
+
+            <article class="cert-item" data-cert-cat="infra">
+              <div class="cert-top">
+                <span class="cert-org">Fundação Bradesco</span>
+                <span class="cert-hours"><span class="cert-hours-num">7</span><span class="cert-hours-unit">h</span></span>
+              </div>
+              <strong class="cert-title">Fundamentos de Hardware e Software</strong>
+              <div class="cert-foot"><span>Redes &amp; Infra</span><span class="cert-index">09</span></div>
+            </article>
+
+            <article class="cert-item" data-cert-cat="dev">
+              <div class="cert-top">
+                <span class="cert-org">Fundação Bradesco</span>
+                <span class="cert-hours"><span class="cert-hours-num">18</span><span class="cert-hours-unit">h</span></span>
+              </div>
+              <strong class="cert-title">Programação Básica em Python</strong>
+              <div class="cert-foot"><span>Python &amp; Dev</span><span class="cert-index">10</span></div>
+            </article>
+
+            <article class="cert-item" data-cert-cat="dev">
+              <div class="cert-top">
+                <span class="cert-org">Fundação Bradesco</span>
+                <span class="cert-hours"><span class="cert-hours-num">15</span><span class="cert-hours-unit">h</span></span>
+              </div>
+              <strong class="cert-title">Projetos de TI</strong>
+              <div class="cert-foot"><span>Gestão T.I.</span><span class="cert-index">11</span></div>
+            </article>
+
+            <article class="cert-item" data-cert-cat="dev">
+              <div class="cert-top">
+                <span class="cert-org">Cruzeiro do Sul</span>
+                <span class="cert-hours"><span class="cert-hours-num">2</span><span class="cert-hours-unit">h</span></span>
+              </div>
+              <strong class="cert-title">Engenharia de Prompt &amp; IA</strong>
+              <div class="cert-foot"><span>IA Aplicada</span><span class="cert-index">12</span></div>
+            </article>
+
+            <article class="cert-item" data-cert-cat="dev">
+              <div class="cert-top">
+                <span class="cert-org">Santander Open Academy</span>
+                <span class="cert-hours"><span class="cert-hours-num">2</span><span class="cert-hours-unit">h</span></span>
+              </div>
+              <strong class="cert-title">Domine a IA com Gemini</strong>
+              <div class="cert-foot"><span>IA Aplicada</span><span class="cert-index">13</span></div>
+            </article>
+
+            <article class="cert-item" data-cert-cat="dev">
+              <div class="cert-top">
+                <span class="cert-org">S.O.S. Tecnologia</span>
+                <span class="cert-hours"><span class="cert-hours-num">36</span><span class="cert-hours-unit">h</span></span>
+              </div>
+              <strong class="cert-title">Excel Intermediário</strong>
+              <div class="cert-foot"><span>Dados &amp; Relatórios</span><span class="cert-index">14</span></div>
+            </article>
           </div>
         </div>
       </div>
