@@ -7,7 +7,7 @@ Portfólio interativo inspirado na estética **RedSun (Obsidian Dark + Scroll An
 ## Destaques
 - **Hero com Foto & Arco Eclipse Solar (`css/lighting.css` + `js/lighting.js`):** anéis concêntricos iluminados em laranja que reagem à rolagem + Dashboard interativo sobreposto.
 - **Formação & Experiências em Abas Específicas:** Graduação em ADS (Cruzeiro do Sul, 2026–2028), Técnico Eletrônico – Suporte e Segurança, Líder de Produção (Hiper Holding) e Analista Operacional (Triggy Associados).
-- **14 Cursos e Certificações Filtráveis (273h totais):** AWS - Cibersegurança (46h — DIO & AWS), Cisco Networking Academy (6 cursos, 135h), Fundação Bradesco (4 cursos, 52h), S.O.S. Tecnologia (36h), Cruzeiro do Sul (2h) e Santander Open Academy (2h).
+- **18 Cursos e Certificações Filtráveis (420h totais):** destaque para a **Junior Cybersecurity Analyst Career Path (120h — Cisco)**, além de Cyber Threat Management (16h — Cisco), Cybersecurity Fundamentals (6h — IBM SkillsBuild), Introduction to Network Analysis (5h — Centri), AWS - Cibersegurança (46h — DIO & AWS), Cisco Networking Academy (6 cursos), Fundação Bradesco (4), S.O.S. Tecnologia, Cruzeiro do Sul e Santander Open Academy.
 - **Projetos Reais no Meio do Site:**
   - **[WinAudit](https://github.com/RuanDeivi/WinAudit):** Windows Security Auditor em Python (somente leitura, bloqueio regex `_FORBIDDEN`, sem `shell=True`, `html.escape`, SIDs e relatório HTML com score 79/100) + simulador CLI ao vivo.
   - **[Help Desk API](https://github.com/RuanDeivi/helpdesk-api):** API REST em FastAPI + SQLite + Pydantic + Swagger UI.
