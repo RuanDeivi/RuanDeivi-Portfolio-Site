@@ -11,6 +11,7 @@ Portfólio interativo inspirado na estética **RedSun (Obsidian Dark + Scroll An
 - **Projetos Reais no Meio do Site:**
   - **[WinAudit](https://github.com/RuanDeivi/WinAudit):** Windows Security Auditor em Python (somente leitura, bloqueio regex `_FORBIDDEN`, sem `shell=True`, `html.escape`, SIDs e relatório HTML com score 79/100) + simulador CLI ao vivo.
   - **[Help Desk API](https://github.com/RuanDeivi/helpdesk-api):** API REST em FastAPI + SQLite + Pydantic + Swagger UI.
+  - **Homelab Proxmox VE (em evolução):** servidor dedicado privado rodando Proxmox VE como base para laboratório isolado de VMs Windows/Linux e futuro Mini-SOC.
 - **Vagas & Currículo PDF (`cv.html`):** seções direcionadas para **Estágio em T.I.**, **Analista SOC Jr** e **Infraestrutura Jr**, além de currículo pronto para impressão/PDF.
 
 ## Contato

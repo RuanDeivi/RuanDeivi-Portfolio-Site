@@ -349,6 +349,7 @@
           <span>PowerShell</span>
           <span>FastAPI</span>
           <span>Linux &amp; Windows</span>
+          <span>Proxmox VE</span>
         </div>
       </div>
     </div>
@@ -810,6 +811,75 @@
             </ul>
           </div>
         </div>
+
+        <!-- Split 3: Homelab Proxmox VE (Texto Esq / Visual de Topologia & Roadmap Dir) -->
+        <div class="split-block">
+          <div class="split-copy reveal">
+            <div class="lab-status-row">
+              <span class="lab-badge lab-badge--live">● Hypervisor Online</span>
+              <span class="lab-badge lab-badge--roadmap">Em evolução · Mini-SOC</span>
+            </div>
+            <h3>Homelab Proxmox VE: laboratório privado de Infra &amp; SOC</h3>
+            <p>
+              Estruturei um servidor doméstico dedicado rodando <strong>Proxmox VE</strong> em rede privada (isolado da internet) para praticar virtualização, administração de sistemas e evoluir um ambiente controlado de estudos defensivos.
+            </p>
+            <ul class="orange-checks">
+              <li>
+                <span class="check-box" aria-hidden="true">✓</span>
+                <span><strong>Já no ar:</strong> Proxmox VE instalado em hardware dedicado, com acesso restrito à rede local para manter superfície de ataque zero.</span>
+              </li>
+              <li>
+                <span class="check-box" aria-hidden="true">✓</span>
+                <span><strong>Próxima etapa:</strong> criação de VMs isoladas Windows (para testes do WinAudit) e Linux (Debian/Ubuntu) em rede interna.</span>
+              </li>
+              <li>
+                <span class="check-box" aria-hidden="true">✓</span>
+                <span><strong>Roadmap Mini-SOC:</strong> firewall virtual (pfSense/OPNsense) e SIEM (Wazuh) para coleta de logs e simulação de alertas N1.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="split-visual-box reveal reveal-delay-1">
+            <div class="feature-row-card is-active">
+              <span class="feature-row-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><line x1="6" y1="6.5" x2="6.01" y2="6.5"/><line x1="6" y1="17.5" x2="6.01" y2="17.5"/></svg>
+              </span>
+              <div>
+                <strong>Proxmox VE · Servidor Dedicado <span style="color:#4ade80;font-family:var(--font-mono);font-size:0.7rem;">[ONLINE]</span></strong>
+                <span>Hypervisor Bare-Metal em rede local privada (sem exposição externa)</span>
+              </div>
+            </div>
+
+            <div class="feature-row-card">
+              <span class="feature-row-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+              </span>
+              <div>
+                <strong>VMs Isoladas Windows &amp; Linux <span style="color:#fb923c;font-family:var(--font-mono);font-size:0.7rem;">[FASE 2]</span></strong>
+                <span>Laboratório controlado para testes de hardening, redes e WinAudit</span>
+              </div>
+            </div>
+
+            <div class="feature-row-card">
+              <span class="feature-row-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </span>
+              <div>
+                <strong>Mini-SOC: Wazuh SIEM + Firewall <span style="color:#fb923c;font-family:var(--font-mono);font-size:0.7rem;">[FASE 3]</span></strong>
+                <span>Segmentação de VLANs, ingestão de logs e triagem de incidentes N1</span>
+              </div>
+            </div>
+
+            <div class="shield-radar" aria-hidden="true">
+              <div class="shield-radar__ring"></div>
+              <div class="shield-radar__ring shield-radar__ring--2"></div>
+              <div class="shield-radar__ring shield-radar__ring--3"></div>
+              <div class="shield-radar__badge">
+                <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -886,7 +956,7 @@
             </div>
             <div class="tree-panel">
               <div class="tree-item is-lit"><span class="tree-dot"></span>Cibersegurança &amp; SOC · AWS, Segurança de Endpoint, Hacker Ético, WinAudit</div>
-              <div class="tree-item"><span class="tree-dot"></span>Infraestrutura &amp; Redes · Roteadores, Switches, Cabeamento, CFTV</div>
+              <div class="tree-item"><span class="tree-dot"></span>Infraestrutura &amp; Redes · Proxmox VE, Roteadores, Switches, Cabeamento, CFTV</div>
               <div class="tree-item"><span class="tree-dot"></span>Suporte &amp; Sistemas · Service Desk N1/N2, Windows &amp; Linux</div>
               <div class="tree-item"><span class="tree-dot"></span>Automação &amp; IA · Python 3, PowerShell, FastAPI, Git, Prompt &amp; IA</div>
             </div>
@@ -959,6 +1029,7 @@
               <li><span class="check-box">✓</span><span>Suporte N1/N2 em conectividade, acessos e e-mail</span></li>
               <li><span class="check-box">✓</span><span>CFTV IP/analógico, DVR/NVR e acesso remoto</span></li>
               <li><span class="check-box">✓</span><span>Manutenção de PCs e formatação Windows/Linux</span></li>
+              <li><span class="check-box">✓</span><span>Homelab próprio com Proxmox VE em servidor dedicado</span></li>
               <li><span class="check-box">✓</span><span>CNH A e B · São Bernardo do Campo - SP</span></li>
             </ul>
           </article>
