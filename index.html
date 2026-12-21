@@ -816,25 +816,25 @@
         <div class="split-block">
           <div class="split-copy reveal">
             <div class="lab-status-row">
-              <span class="lab-badge lab-badge--live">● Hypervisor Online</span>
-              <span class="lab-badge lab-badge--roadmap">Em evolução · Mini-SOC</span>
+              <span class="lab-badge lab-badge--live">● Hypervisor &amp; Lab Online</span>
+              <span class="lab-badge lab-badge--roadmap">Rede Isolada vmbr1</span>
             </div>
             <h3>Homelab Proxmox VE: laboratório privado de Infra &amp; SOC</h3>
             <p>
-              Estruturei um servidor doméstico dedicado rodando <strong>Proxmox VE</strong> em rede privada (isolado da internet) para praticar virtualização, administração de sistemas e evoluir um ambiente controlado de estudos defensivos.
+              Estruturei um servidor doméstico dedicado rodando <strong>Proxmox VE (16 GB RAM)</strong> em rede privada (isolado da internet) com bridge dedicada <code>vmbr1</code> (<code>10.10.10.0/24</code>), containers Linux em produção local e VM preparada para SIEM.
             </p>
             <ul class="orange-checks">
               <li>
                 <span class="check-box" aria-hidden="true">✓</span>
-                <span><strong>Já no ar:</strong> Proxmox VE instalado em hardware dedicado, com acesso restrito à rede local para manter superfície de ataque zero.</span>
+                <span><strong>Hypervisor &amp; Rede Isolada:</strong> Proxmox VE dedicado sem exposição externa + bridge <code>vmbr1</code> com NAT controlado para treinos seguros.</span>
               </li>
               <li>
                 <span class="check-box" aria-hidden="true">✓</span>
-                <span><strong>Próxima etapa:</strong> criação de VMs isoladas Windows (para testes do WinAudit) e Linux (Debian/Ubuntu) em rede interna.</span>
+                <span><strong>Containers LXC ativos:</strong> <code>lab-target</code> (SSH + Nginx) e <code>lab-analyst</code> (<code>nmap</code>, <code>tcpdump</code>, <code>tshark</code>) validados em scan interno.</span>
               </li>
               <li>
                 <span class="check-box" aria-hidden="true">✓</span>
-                <span><strong>Roadmap Mini-SOC:</strong> firewall virtual (pfSense/OPNsense) e SIEM (Wazuh) para coleta de logs e simulação de alertas N1.</span>
+                <span><strong>VM Mini-SOC provisionada:</strong> <code>soc-wazuh</code> (Ubuntu 24.04 Cloud-Init · 4 GB RAM · 40 GB) pronta para instalação do Wazuh SIEM e coleta de logs.</span>
               </li>
             </ul>
           </div>
@@ -845,18 +845,18 @@
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><line x1="6" y1="6.5" x2="6.01" y2="6.5"/><line x1="6" y1="17.5" x2="6.01" y2="17.5"/></svg>
               </span>
               <div>
-                <strong>Proxmox VE · Servidor Dedicado <span style="color:#4ade80;font-family:var(--font-mono);font-size:0.7rem;">[ONLINE]</span></strong>
-                <span>Hypervisor Bare-Metal em rede local privada (sem exposição externa)</span>
+                <strong>Proxmox VE · Rede Isolada vmbr1 <span style="color:#4ade80;font-family:var(--font-mono);font-size:0.7rem;">[ONLINE]</span></strong>
+                <span>Hypervisor Bare-Metal (16 GB RAM) + LAN privada 10.10.10.0/24</span>
               </div>
             </div>
 
-            <div class="feature-row-card">
+            <div class="feature-row-card is-active">
               <span class="feature-row-icon" aria-hidden="true">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
               </span>
               <div>
-                <strong>VMs Isoladas Windows &amp; Linux <span style="color:#fb923c;font-family:var(--font-mono);font-size:0.7rem;">[FASE 2]</span></strong>
-                <span>Laboratório controlado para testes de hardening, redes e WinAudit</span>
+                <strong>LXC lab-target &amp; lab-analyst <span style="color:#4ade80;font-family:var(--font-mono);font-size:0.7rem;">[ONLINE]</span></strong>
+                <span>Debian 12: SSH/Nginx vs nmap, tcpdump &amp; tshark validados na vmbr1</span>
               </div>
             </div>
 
@@ -865,8 +865,8 @@
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
               </span>
               <div>
-                <strong>Mini-SOC: Wazuh SIEM + Firewall <span style="color:#fb923c;font-family:var(--font-mono);font-size:0.7rem;">[FASE 3]</span></strong>
-                <span>Segmentação de VLANs, ingestão de logs e triagem de incidentes N1</span>
+                <strong>VM soc-wazuh · Ubuntu 24.04 <span style="color:#fb923c;font-family:var(--font-mono);font-size:0.7rem;">[VM PRONTA]</span></strong>
+                <span>Cloud-Init 4 GB RAM / 40 GB · próxima etapa: Wazuh SIEM &amp; agentes</span>
               </div>
             </div>
 
